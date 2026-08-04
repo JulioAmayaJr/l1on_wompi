@@ -2,8 +2,8 @@
 <odoo>
 
     <record id="payment_provider_wompi" model="payment.provider">
-        <field name="wompi_app_id">403d0f2d-8dc3-44e4-a23e-568e30681d8d</field>
-        <field name="wompi_api_secret">2069a278-3ade-471a-802a-85cea1e65670</field>
+        <field name="wompi_app_id">41e11145-5522-4bf3-83bc-9b46f5220b3a</field>
+        <field name="wompi_api_secret">905d9990-f4cb-4d5e-994a-786371abc007</field>
         <field name="state">test</field>
     </record>
 
